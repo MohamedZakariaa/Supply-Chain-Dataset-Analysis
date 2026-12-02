@@ -11,12 +11,12 @@ An end-to-end Business Intelligence solution built in Microsoft Power BI. It ana
 
 ## 📊 Executive KPI Snapshot (2021–2025)
 
-| Supply chain pillar | Key metrics | Core finding |
-|---|---|---|
-| **Commercial sales** | $339.7M confirmed revenue · 3,754 orders · 15.0K km | Revenue grew +63% ($50.7M → $82.6M). Domestic is 63% ($214.05M) and Export 37% ($125.61M) |
-| **Production & quality** | 89% OEE · 97% plan attainment · 3.47% average scrap | Strong plant health, but the Line D night shift spikes to 8.52% scrap against 4.46% on the day shift |
-| **Logistics & export** | 78.9% on-time delivery · $3.08M freight ($57.01/ton) | Sea freight averages 2.4 days of delay against 0.5 for trucks, and 22% of export document sets are incomplete |
-| **Procurement & stock** | $250.5M PO spend · 54.4% late POs · 3.78 days average delay | Material quality is high (0.2% rejection), but late vendors go with LSHF overstock (253 days of cover) |
+| Supply Chain Pillar | Key Metrics | Core Finding |
+| :--- | :--- | :--- |
+| **Commercial Sales** | **$339.67M** Confirmed Revenue · **3,754** Orders · **15.0K km** | Revenue grew **+63%** ($50.7M → $82.6M); **63.0%** Domestic ($214.05M) vs **37.0%** Export ($125.61M). |
+| **Production & Quality** | **89% OEE** · **97%** Plan Attainment · **3.47%** Avg Scrap | Strong plant health (Lines E & F at **90%** OEE), but **Line D night shift** spikes to **8.52% scrap** vs 4.46% day. |
+| **Logistics & Export** | **78.9% OTD** · **5,133** Shipments · **$3.08M** Freight ($57.01/ton) | Sea freight delays run **5× longer** than trucks (**2.4d** vs **0.5d**); **22%** of export document sets are incomplete. |
+| **Procurement & Stock** | **$250.47M** PO Spend · **54.4% Late POs** · **3.78d** Avg Delay | High material quality (**0.2%** rejection), but late vendors (**Hebei Steel 6.68d**) drive **LSHF overstock (253d cover)**. |
 
 ## 🛠️ Technical Highlights
 
