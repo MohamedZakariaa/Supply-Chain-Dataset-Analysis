@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Microsoft Office temporary files
+~$*.xlsx
+~$*.docx
+~$*.pptx
+*.tmp
+
+# Power BI Project (.pbip) local cache & settings
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+**/*.pbix.tmp
+
+# Python & Jupyter (if EDA notebooks are added later)
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
