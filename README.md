@@ -59,3 +59,17 @@ An end-to-end Business Intelligence solution built in Microsoft Power BI. It ana
 3. To see the Logistics map, go to **File → Options and settings → Options → Global → Security** and enable *Map and Filled map visuals*.
 
 Full documentation and presentation slides are in [`/docs`](docs).
+
+
+## 🚀 How to Run Locally
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/MohamedZakariaa/Supply-Chain-Dataset-Analysis.git](https://github.com/MohamedZakariaa/Supply-Chain-Dataset-Analysis.git)
+   cd Supply-Chain-Dataset-Analysis
+
+Open the dashboard:
+Launch dashboard/Egypt_Cable_Factory_Supply_Chain.pbix using Microsoft Power BI Desktop.
+
+Point to the local data/ folder (if prompted on refresh):
+Go to Home → Transform data → Data source settings, update the file path to your local data/ directory, then click Close & Apply and Refresh.
